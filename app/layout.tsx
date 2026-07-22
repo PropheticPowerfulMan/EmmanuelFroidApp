@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     default: businessConfig.projectName,
     template: `%s | ${businessConfig.companyName}`
   },
-  description: "Services professionnels de froid, climatisation, maintenance et équipements à Kinshasa.",
+  description: "Professional refrigeration, HVAC, maintenance, emergency repair, and cooling equipment services in Kinshasa.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000")
 };
 

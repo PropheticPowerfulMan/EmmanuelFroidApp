@@ -24,14 +24,14 @@ export default function HomePage() {
           <div className="grid flex-1 items-center gap-10 py-12 lg:grid-cols-[1.1fr_0.9fr]">
             <div className="max-w-3xl">
               <p className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-cyan">
-                Kinshasa | Climatisation | Refrigeration | Maintenance
+                Kinshasa | HVAC | Refrigeration | Maintenance
               </p>
               <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
                 {businessConfig.slogan}
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-frost">
-                Emmanuel Froid installe, entretient et repare les systemes de froid pour les maisons,
-                commerces, hotels, hopitaux, supermarches et sites industriels.
+                Emmanuel Froid installs, maintains, and repairs cooling systems for homes,
+                businesses, hotels, hospitals, supermarkets, and industrial sites.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Button href="/devis">

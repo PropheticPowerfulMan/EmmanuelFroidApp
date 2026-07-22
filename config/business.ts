@@ -1,15 +1,15 @@
 export const businessConfig = {
   companyName: "Emmanuel Froid",
   projectName: "Emmanuel Froid App",
-  slogan: "Maitriser le froid, livrer le confort",
-  country: "Republique democratique du Congo",
+  slogan: "Mastering Cold. Delivering Comfort.",
+  country: "Democratic Republic of the Congo",
   primaryCity: "Kinshasa",
-  phone: "[PHONE NUMBER]",
-  whatsapp: "[WHATSAPP NUMBER]",
-  email: "[EMAIL ADDRESS]",
-  address: "[COMPANY ADDRESS]",
-  workingHours: "Lundi a samedi, 8:00 - 18:00",
+  phone: "[PHONE]",
+  whatsapp: "[WHATSAPP]",
+  email: "[EMAIL]",
+  address: "[ADDRESS]",
+  workingHours: "Monday-Saturday, 08:00-18:00",
   emergencyService: "24/7",
   primaryServiceArea: "Kinshasa",
-  extendedServiceArea: "Autres provinces selon le projet"
+  extendedServiceArea: "Other provinces depending on project scope"
 } as const;

@@ -4,7 +4,7 @@ Production-grade web platform for Emmanuel Froid, a refrigeration and air-condit
 
 ## Current Status
 
-Phase 0 analysis is documented and Phase 1 foundation has been started. The application uses Next.js App Router, React, TypeScript strict mode, Tailwind CSS, Supabase placeholders, Vitest, ESLint, Prettier, and GitHub Actions.
+Phase 0 analysis is documented and Phase 1 foundation has been started on `feat/project-foundation`. The application uses Next.js App Router, React, TypeScript strict mode, Tailwind CSS, centralized business/site configuration, Supabase placeholders, Vitest, ESLint, Prettier, and GitHub Actions.
 
 ## Getting Started
 
@@ -14,6 +14,8 @@ npm run dev
 ```
 
 Copy `.env.example` to `.env.local` and provide real integration values when available. Do not commit secrets.
+
+If npm is slow or unstable on Windows, use Node 20 LTS where possible and retry with a clean `node_modules` directory.
 
 ## Quality Commands
 
